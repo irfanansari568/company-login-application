@@ -1,9 +1,12 @@
 def login(username, password):
-if username == "admin" and password == "admin123":
-return True
+if not username:
+return "Username cannot be empty"
 
-return False
+if username == "admin" and password == "admin123":
+return f"Welcome, {username}!"
+
+return "Invalid username or password"
 
 
 if __name__ == "__main__":
-print("Login successful")
+print(login("admin", "admin123"))

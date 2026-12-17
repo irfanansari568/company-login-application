@@ -1,5 +1,5 @@
 def login(username, password):
-if not username:
+if not username or not username.strip():
 return "Username cannot be empty"
 
 if username == "admin" and password == "admin123":
